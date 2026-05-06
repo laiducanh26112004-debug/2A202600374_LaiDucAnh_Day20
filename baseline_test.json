@@ -1,0 +1,72 @@
+{
+  "timestamp": "2026-05-06T13:22:58.227167",
+  "query": "What is machine learning?",
+  "summary": {
+    "baseline": {
+      "runs": 2,
+      "success_rate": 0.0,
+      "avg_latency_seconds": 0.0,
+      "avg_quality_score": 0.0,
+      "total_runs_time": 6.014520700031426
+    },
+    "multi_agent": {
+      "runs": 0,
+      "success_rate": 0.0,
+      "avg_latency_seconds": 0.0,
+      "avg_quality_score": 0.0,
+      "total_runs_time": 0
+    },
+    "comparison": {
+      "latency_difference_percent": 0.0,
+      "quality_difference_percent": 0.0,
+      "cost_difference_usd": null
+    }
+  },
+  "baseline_runs": [
+    {
+      "query": "What is machine learning?",
+      "mode": "baseline",
+      "latency_seconds": 3.0082646000082605,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_usd": null,
+      "iterations": null,
+      "agents_executed": [],
+      "sources_count": null,
+      "research_completeness": null,
+      "analysis_depth": null,
+      "answer_structure": null,
+      "source_coverage": null,
+      "token_efficiency": null,
+      "quality_score": null,
+      "answer": null,
+      "error": "RetryError[<Future at 0x2d8c8de7390 state=finished raised AgentExecutionError>]",
+      "success": false,
+      "timestamp": 1778048575.2127123
+    },
+    {
+      "query": "What is machine learning?",
+      "mode": "baseline",
+      "latency_seconds": 3.0062561000231653,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost_usd": null,
+      "iterations": null,
+      "agents_executed": [],
+      "sources_count": null,
+      "research_completeness": null,
+      "analysis_depth": null,
+      "answer_structure": null,
+      "source_coverage": null,
+      "token_efficiency": null,
+      "quality_score": null,
+      "answer": null,
+      "error": "RetryError[<Future at 0x2d8c8d979b0 state=finished raised AgentExecutionError>]",
+      "success": false,
+      "timestamp": 1778048578.2190344
+    }
+  ],
+  "multi_agent_runs": []
+}

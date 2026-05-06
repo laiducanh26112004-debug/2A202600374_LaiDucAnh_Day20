@@ -1,0 +1,5 @@
+What is machine learning?
+Explain transformer architecture
+How does RAG work?
+What is vector search?
+Compare supervised vs unsupervised learning
